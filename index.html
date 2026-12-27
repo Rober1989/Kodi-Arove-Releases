@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AroVe - Suscripciones</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+        body {
+            background-color: #062033;
+            color: #F0F0F0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 25px 15px;
+        }
+        .header { text-align: center; margin-bottom: 25px; }
+        .header img { max-width: 210px; height: auto; margin-bottom: 12px; }
+        .header h1 { color: #F5B841; font-size: 26px; letter-spacing: 1.5px; text-transform: uppercase; }
+        .header p { color: #2CE5F5; font-size: 15px; margin-top: 6px; }
+        .planes { display: flex; flex-direction: column; gap: 18px; width: 100%; max-width: 420px; }
+        .card {
+            background: rgba(10, 42, 67, 0.95);
+            border: 2px solid #2CE5F5;
+            border-radius: 14px;
+            padding: 22px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+        .card.destacado { border-color: #F5B841; }
+        .badge {
+            display: inline-block;
+            background: #F5B841;
+            color: #062033;
+            font-weight: bold;
+            font-size: 12px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+        .duracion { font-size: 20px; font-weight: bold; color: #FFFFFF; margin-bottom: 6px; }
+        .precio { font-size: 36px; font-weight: 800; color: #F5B841; margin-bottom: 14px; }
+        .btn-paypal {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            background: #2CE5F5;
+            color: #062033;
+            font-weight: bold;
+            font-size: 16px;
+            text-decoration: none;
+            border-radius: 8px;
+            text-transform: uppercase;
+            transition: background 0.2s;
+        }
+        .btn-paypal:hover { background: #F5B841; }
+        .nota-concepto {
+            margin-top: 24px;
+            max-width: 420px;
+            background: rgba(245, 184, 65, 0.12);
+            border: 1px solid #F5B841;
+            border-radius: 10px;
+            padding: 14px;
+            font-size: 14px;
+            text-align: center;
+            line-height: 1.5;
+        }
+        .nota-concepto strong { color: #F5B841; }
+        .footer { margin-top: 25px; font-size: 13px; color: #8FAEC4; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <img src="logo.png" alt="Logo AroVe">
+        <h1>Suscripciones AroVe</h1>
+        <p>Elige tu plan para renovar tu acceso</p>
+    </div>
+
+    <div class="planes">
+        <div class="card">
+            <div class="duracion">1 MES</div>
+            <div class="precio">10 €</div>
+            <a class="btn-paypal" href="https://paypal.com" target="_blank">Pagar 10 € con PayPal</a>
+        </div>
+
+        <div class="card destacado">
+            <div class="badge">Más elegido</div>
+            <div class="duracion">3 MESES</div>
+            <div class="precio">25 €</div>
+            <a class="btn-paypal" href="https://paypal.com" target="_blank">Pagar 25 € con PayPal</a>
+        </div>
+
+        <div class="card">
+            <div class="duracion">6 MESES</div>
+            <div class="precio">50 €</div>
+            <a class="btn-paypal" href="https://paypal.com" target="_blank">Pagar 50 € con PayPal</a>
+        </div>
+    </div>
+
+    <div class="nota-concepto">
+        ⚠️ <strong>IMPORTANTE AL PAGAR:</strong><br>
+        En la nota o concepto de PayPal escribe exactamente:<br>
+        <strong>Donacion proyecto Arove</strong><br>
+        <em>(La activación en tu televisor es automática tras confirmar el pago).</em>
+    </div>
+
+    <div class="footer">Proyecto AroVe • Soporte y Renovaciones</div>
+</body>
+</html>
